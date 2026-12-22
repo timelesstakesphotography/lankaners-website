@@ -1,0 +1,68 @@
+{
+  "_source": "Transcribed from the three Lankaners menu boards Sujen sent on 22 Dec 2026. price null = no price on the board. v = marked (v) on the board.",
+  "sections": [
+    {"id": "starters", "title": "Starters", "note": "Short eats, fresh from the counter.", "groups": [
+      {"items": [
+        ["Mutton Roll", "£1.00"], ["Chilli Chicken Roll", "£0.90"], ["Butter Chicken Roll", "£1.00"],
+        ["Egg & Fish Roll", "£0.90"], ["Veg Roll", "£0.80"]]},
+      {"items": [["Mutton Patties", "£0.90"], ["Butter Chicken Patties", "£0.90"], ["Fish Patties", "£0.80"]]},
+      {"items": [["Fish Cutlet", "£0.70"], ["Ulundhu Vadai", "£0.50"], ["Kadalai Vadai", "£0.50"]]}
+    ]},
+    {"id": "specials", "title": "Lankaners Specials", "groups": [
+      {"items": [
+        ["Jaffna Smash Burger", "£6.50"],
+        ["Wings (4)", "£3.50", "Classic Fried / Jaffna Jerk / Devilled / Sambal Mayo / Naga / Garlic Pepper"],
+        ["Curry Mac + Cheese", "£9.00"], ["Jaffna Lasagne", "£5.00"], ["Naga Kothu", "£9.00"],
+        ["Nasi Kothu", "£3.50"], ["Cheese Kothu", "£7.50 / £8.50", "Chicken / Mutton"],
+        ["Bucket Biryani (serves 4)", "£25.00 / £30.00", "Chicken / Mutton"],
+        ["Fish & Chips", "£9.00", "Also with chicken or mutton instead of fish"],
+        ["Jaffna Fish & Chips", "£9.00", "Served with chilli aubergine & onion raita"]]}
+    ]},
+    {"id": "mains", "title": "Mains", "groups": [
+      {"title": "Kothu / Pittu Kothu", "items": [["Chicken", "£7.00"], ["Mutton", "£8.00"], ["Seafood", "£9.00"], ["Veg", "£5.00"], ["Mix", "£10.00"]]},
+      {"title": "Biryani", "items": [["Chicken", "£7.00"], ["Mutton", "£8.00"]]},
+      {"title": "Dosa & Idly", "items": [
+        ["Dosa (3 pieces)", "£3.75", "Served with sambar and chutney"],
+        ["Masala Dosa", "£4.75", "Served with sambar and chutney"],
+        ["Idly (3 pieces)", "£4.00", "Served with sambar, chutney and vadai"]]}
+    ]},
+    {"id": "curries", "title": "Curries", "groups": [
+      {"title": "Meat & seafood", "items": [
+        ["Mutton Curry", "£7.50"], ["Chicken Curry", "£6.50"], ["Prawn Curry", "£7.50"], ["Fish Curry", "£5.50"],
+        ["Devilled", "from £8.00", "Mutton / Chicken / Prawn"]]},
+      {"title": "Veg", "items": [
+        ["Aubergine Perital", "£3.75", null, "v"], ["Beans Perital", "£3.00", null, "v"], ["Beetroot Curry", "£3.00", null, "v"],
+        ["Chilli Aubergine", "£3.50", null, "v"], ["Keerai Curry", "£3.00", null, "v"], ["Parupu", "£2.50", null, "v"],
+        ["Soya Meat", "£3.50", null, "v"], ["Thakali Kulambu", "£3.50", null, "v"]]}
+    ]},
+    {"id": "breads", "title": "Rice & Breads", "groups": [
+      {"items": [["Roti", "£1.00"], ["Garlic Roti", "£1.50"], ["Chilli Roti", "£1.50"], ["Chilli & Garlic Roti", "£1.50"],
+        ["Cheese Roti", "£1.50"], ["Plain White Rice", "£2.50"]]}
+    ]},
+    {"id": "drinks", "title": "Drinks", "groups": [
+      {"items": [["Milo", null], ["Sarbath", null], ["Mint Nelli Crush", null], ["Blue Coconut Cooler", null],
+        ["Canned Drinks", null], ["Necto", null], ["Cream Soda", null], ["Orange Barley", null]]}
+    ]},
+    {"id": "desserts", "title": "Desserts", "groups": [
+      {"items": [["Payasam", null], ["Flavoured Payasam", null, "Milo / Jaggery / Mango / Pineapple / Strawberry"]]}
+    ]}
+  ],
+  "box": {
+    "from": "£7.00",
+    "bases": ["Seasoned Rice", "Fries", "Sliced Roti"],
+    "mains": [
+      ["Chicken Curry", "£7.00"], ["Butter Chicken", "£7.50"], ["Jaffna Red Chicken", "£7.00"], ["Jaffna Jerk", "£7.00"],
+      ["Naga Chicken", "£7.50"], ["Jaffna Creamy Chicken", "£7.50"], ["Chilli Chicken", "£7.50"], ["Chilli Paneer", "£7.00"],
+      ["Mutton Curry", "£8.00"], ["Garlic Pepper Mutton Fry", "£8.00"], ["Devilled Mutton", "£8.00"], ["Mackerel Stir Fry", "£7.00"],
+      ["Fish Curry", "£7.50"], ["Prawn Curry", "£9.50"], ["Devilled Prawn", "£9.50"]],
+    "sauces": ["House Garlic", "House Chilli", "House White Sauce", "House Green Chilli", "Naga Mayo", "Ranch", "Seafood Sauce", "Heinz Ketchup", "Mayo", "BBQ", "Sweet Chilli"],
+    "toppings": ["Lettuce", "Cucumber", "Tomato", "Sri Lankan Onions", "Pink Pickled Onions", "Green Chilli", "Spicy Onion Relish", "Crispy Onions", "Chilli Oil", "Cheese"]
+  },
+  "riceSet": {
+    "from": "£7.50",
+    "meat": [["Mutton", "£8.00"], ["Chicken", "£7.50"], ["Fish", "£7.50"], ["Prawn", "£9.00"], ["Soya Meat", "£7.50"]],
+    "veg": ["Parupu Curry", "Keerai Curry", "Aubergine Perital", "Chilli Aubergine", "Carrot Sambal", "Beetroot Curry", "Beans Curry", "Thakali Kulambu"]
+  },
+  "student": [["Jaffna Red Chicken", "£3.50"], ["Butter Chicken", "£4.00"]],
+  "weekly": [["Every Friday", "Veg Thali", "£8.00"], ["Every Saturday", "Lamprais", "£12.00"]]
+}
